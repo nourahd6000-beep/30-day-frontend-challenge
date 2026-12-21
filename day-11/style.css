@@ -1,0 +1,40 @@
+h1{
+    color: blue;
+}   
+.heading{
+    color: green;
+}  
+#title{
+    color: red;
+}  
+
+.heading{ color: pink;} 
+
+.heading{ color: yellow;} 
+
+body{
+    color: teal;
+    font-family: cursive;
+    border: 5px solid yellow;
+}
+
+p{ color: yellowgreen;}
+
+div.box{ color: coral;}
+
+.card{
+    background-color: rgb(235, 132, 225);
+    padding: 5px;
+    border-radius: 15px;
+    border-color: brown;
+    
+}
+
+/*
+specificity scores
+1. p {0,0,1}
+2. card {0,1,0}
+3. #title {1,0,0}
+4. heading {0,1,0}
+5. h1 {0,0,1}
+*/
