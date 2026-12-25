@@ -1,0 +1,128 @@
+*{
+    box-sizing: border-box;
+}
+
+.navbar ul{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 0.5rem;
+    padding: 0;
+    margin: 0; 
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.gallery .featured{
+    grid-column: span 2;
+}
+
+body{
+    display: grid;
+    grid-template-areas: 
+    "header header" 
+    "main aside" 
+    "footer footer";
+
+    grid-template-columns: 2fr 1fr;
+    gap: 15px;
+    margin-top: 0;
+    background-color: #fbf6ec;
+}
+
+.page{
+    grid-column: 1/-1;
+}
+
+.header{
+    grid-area: header;
+    background-color:rgb(63, 39, 2);
+    padding: 20px 24px;
+    border-radius: 10px;
+    color: rgb(245, 239, 191);
+    text-align: center;
+   
+   
+}
+
+.main-site{
+    grid-area: main;
+    background-color: rgb(245, 239, 191);
+    padding: 20px 24px;
+    border-radius: 10px;
+}
+
+.sidenote{
+    grid-area: aside;
+    background-color:  rgb(245, 239, 191);
+    padding: 20px 24px;
+    border-radius: 10px;
+    border-top: 4px solid;
+    border-bottom: 2px solid;
+    border-color: rgb(63, 39, 2);
+    text-align: center;
+}
+
+footer{
+    grid-area: footer;
+    background-color: rgb(63, 39, 2);
+    color: rgb(245, 239, 191);
+    text-align: center;
+    border-radius: 10px;
+}
+
+.navbar a{
+    color:  rgb(245, 239, 191);
+    text-decoration: none;
+}
+
+.navbar a:hover{
+    color: rgb(253, 253, 250);
+}
+
+@media (min-width: 375px) {
+    .navbar ul {
+        flex-direction: column;
+    }
+}
+
+.gallery{
+    grid-template-columns: 1fr;
+}
+body{font-size: 75%;}
+
+@media (min-width: 768px) {
+    .navbar ul {
+        flex-direction: row;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    img{
+       max-width: 100%;
+  height: auto;
+    }
+
+    body{
+      font-size: 75%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
