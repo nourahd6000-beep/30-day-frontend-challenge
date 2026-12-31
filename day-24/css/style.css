@@ -1,0 +1,19 @@
+.highlight{
+    color:cornflowerblue;
+    background-color: darkseagreen;
+}
+
+.mood-morning{
+    background: lightskyblue;
+    color:darkblue;
+}
+
+.mood-afternoon{
+    background: yellow;
+    color: orange;
+}
+
+.mood-night{
+    background: navy;
+    color: deepskyblue;
+}
